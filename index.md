@@ -7,8 +7,7 @@ Hi! I'm **Ajwad**, a CS student at **UC San Diego**. *This site was built with M
 ### Lab 10 Icebreaker
 If I could only eat one meal for the rest of my life, it would be **sushi** (or maybe *tonkotsu ramen*).
 
-![UCSD Geisel Library](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Geisel_Library%2C_UCSD.jpg/640px-Geisel_Library%2C_UCSD.jpg)
-
+![GitHub Octocat](https://github.githubassets.com/images/modules/logos_page/Octocat.png)
 ---
 
 ### Interactive Fun Feature (Click to Expand!)
